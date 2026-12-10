@@ -14,3 +14,18 @@
 .steps li p{margin:5px 0}
 @media(min-width:650px){.labGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.narrow .labGrid img{height:215px}}
 .card img.labThumb{height:auto}
+
+/* Cisco journal */
+.journal{display:grid;gap:12px;margin:22px 0}
+.journal a{display:block;padding:18px 20px;border-radius:12px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--text);font-size:1.12rem;font-weight:600}
+.journal a:hover,.journal a:focus-visible{border-color:var(--blue)}
+.journal small,.lesson>small{display:block;margin-bottom:6px;color:var(--blue)}
+.journal span,.lesson figcaption{display:block;font-size:.96rem;color:var(--muted);font-weight:400;margin-top:6px}
+.jump{display:flex;gap:10px 20px;flex-wrap:wrap;margin:25px 0}
+.lesson{margin:28px 0 42px;overflow-wrap:anywhere}
+.lesson h2{font-size:1.45rem;margin:32px 0 12px}
+.lesson pre{border:1px solid var(--line);border-radius:10px;line-height:1.7;font-size:.93rem;color:var(--text);white-space:pre;overflow-x:auto}
+.lesson .steps{list-style:decimal}
+.lesson .steps li{line-height:1.7}
+.lesson .labFigure img{max-height:390px}
+@media(min-width:800px){#blog .journal{grid-template-columns:repeat(3,1fr)}}
