@@ -2,4 +2,6 @@
 Gateway 192.168.10.1
 DNS 1.1.1.1 if reachable and permitted</code></pre><h2>How to verify</h2><pre tabindex="0"><code>RouterOS: /ip dns print
 RouterOS: :put [:resolve &quot;example.com&quot;]
-Windows: nslookup example.com</code></pre><h2>Reading the results</h2><p>A successful router lookup does not prove that clients have the correct DNS option.</p><a href="../../#labs">Explore my hands-on projects →</a></article><div class="journal"><a href="../../blog/routeros-addressing/"><small>← Previous · Day 38</small>RouterOS addresses and a default gateway</a><a href="../../blog/mikrotik-dhcp/"><small>Next · Day 40 →</small>DHCP pools, leases and MAC reservations</a></div><a href="../../blog/">All 75 posts</a></main></body></html>
+Windows: nslookup example.com</code></pre><h2>Troubleshooting checkpoint</h2><p>Repeatable diagnostic example, not a captured device output.</p><pre tabindex="0"><code>/ip dns print
+/ping 1.1.1.1
+:put [:resolve "example.com"]</code></pre><p>If IP succeeds but name lookup fails, inspect DNS configuration separately.</p><h2>Reading the results</h2><p>A successful router lookup does not prove that clients have the correct DNS option.</p><a href="../../#labs">Explore my hands-on projects →</a></article><div class="journal"><a href="../../blog/routeros-addressing/"><small>← Previous · Day 38</small>RouterOS addresses and a default gateway</a><a href="../../blog/mikrotik-dhcp/"><small>Next · Day 40 →</small>DHCP pools, leases and MAC reservations</a></div><a href="../../blog/">All 75 posts</a></main></body></html>
